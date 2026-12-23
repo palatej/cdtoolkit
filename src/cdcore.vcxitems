@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Label="Globals">
+    <MSBuildAllProjects Condition="'$(MSBuildVersion)' == '' Or '$(MSBuildVersion)' &lt; '16.0'">$(MSBuildAllProjects);$(MSBuildThisFileFullPath)</MSBuildAllProjects>
+    <HasSharedItems>true</HasSharedItems>
+    <ItemsProjectGuid>{0c9ed50a-9338-4d25-b4d3-8d889ab3882c}</ItemsProjectGuid>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories);$(MSBuildThisFileDirectory)</AdditionalIncludeDirectories>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ProjectCapability Include="SourceItemsFromImports" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="$(MSBuildThisFileDirectory)cblas_1.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cblas_2.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cblas_3.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)cdrandom.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)constants.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)getf2.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)getrf.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)getrf2.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)getrs.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)matrix.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)matrix_0.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)pch.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)polynomials.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)potrf.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)potrs.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)rd001.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)rdvector.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)sequence.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)trtrs.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="$(MSBuildThisFileDirectory)polynomial.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)rd.cpp" />
+  </ItemGroup>
+</Project>
